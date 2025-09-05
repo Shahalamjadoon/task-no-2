@@ -1,0 +1,46 @@
+/* .section{
+    display: flex;
+    width: 1000px;
+    height: 500px;
+    justify-content: space-between;
+
+    
+}
+.catchub-logo{
+    text-align: center;
+}
+.left-content{
+    width: 500px;
+    height: 500px;
+    
+}
+.first-img{
+    width: 120px;
+    height: auto;
+    border-radius: 10px;
+}
+.second-img{
+    width: 120px;
+    height: auto;
+
+}
+.zero{
+    width: 420px;
+
+}
+.one{
+    width: 320px;
+    display: flex;
+
+}
+.Right-content{
+    width: 500px;
+    height: 500px;
+    padding: 32px;
+
+} */
+
+.CONT{
+    margin-left: 10px;
+    margin-right: 10px;
+}
